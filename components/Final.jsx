@@ -83,6 +83,23 @@ export default function Final() {
             {copied ? "Link copied" : "Copy invitation link"}
           </button>
         </div>
+
+        {invitation.credit?.text && (
+          <p className="mt-14 font-sans text-[10px] tracking-[0.25em] text-ink/40">
+            {invitation.credit.url ? (
+              <a
+                href={invitation.credit.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-rosegold"
+              >
+                {invitation.credit.text}
+              </a>
+            ) : (
+              invitation.credit.text
+            )}
+          </p>
+        )}
       </Reveal>
     </section>
   );
