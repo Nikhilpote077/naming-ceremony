@@ -201,7 +201,14 @@ export default function Hero() {
       />
 
       <BabyMobile />
-
+      <motion.div {...up(1.2)} className="mt-3">
+        <p className="font-sans text-xs tracking-[0.3em] text-champagne-600 sm:text-sm">
+          {invitation.blessings.top}
+        </p>
+        <p className="mt-1 font-serif text-xl italic text-rosegold-700">
+          {invitation.blessings.ceremonyTitle}
+        </p>
+      </motion.div>
       <motion.h1
         {...up(1.3)}
         className="gold-text mt-2 max-w-xl font-script text-5xl leading-[1.2] sm:text-7xl"

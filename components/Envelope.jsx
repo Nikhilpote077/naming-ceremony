@@ -3,6 +3,7 @@ import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Heart } from "lucide-react";
 import { Flower, Sparkle } from "./Ornaments";
+import { invitation } from "@/lib/invitation";
 
 export default function Envelope({ onOpen, onDone }) {
   const [stage, setStage] = useState("closed");
@@ -55,6 +56,9 @@ export default function Envelope({ onOpen, onDone }) {
             transition={{ duration: d(0.9) }}
             className="relative text-center"
           >
+            <p className="mb-3 font-sans text-xs tracking-[0.3em] text-champagne-600 sm:text-sm">
+              {invitation.blessings.top}
+            </p>
             <h1 className="font-script text-5xl leading-tight text-rosegold-700 sm:text-6xl">
               A Little Princess Has Arrived!
             </h1>
@@ -88,7 +92,9 @@ export default function Envelope({ onOpen, onDone }) {
               <p className="font-script text-3xl gold-text">
                 You&apos;re Invited
               </p>
-              <p className="text-sm italic text-ink/70">Naming Ceremony</p>
+              <p className="text-sm italic text-ink/70">
+                {invitation.blessings.ceremonyTitle}
+              </p>
             </motion.div>
             <div
               className="absolute inset-0 z-[3] rounded-md"
